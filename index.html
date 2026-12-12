@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ФлориВэлл – букеты в Люберцах у метро «Котельники» под вашу сумму</title>
+<meta name="description" content="Цветочный павильон ФлориВэлл на улице Авиаторов в Люберцах, рядом с метро «Котельники». Букет под вашу сумму и повод, открытки, шары, цветы в колбе, доставка. Каждый день 08:00–22:00.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="ФлориВэлл">
+<meta property="og:title" content="ФлориВэлл – букеты в Люберцах под вашу сумму">
+<meta property="og:description" content="Павильон на улице Авиаторов, у метро «Котельники». Назовите повод и сумму – букет соберут при вас. 08:00–22:00.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="assets/rozy.webp" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%274%27 fill=%27%232b3033%27/%3E%3Ccircle cx=%2716%27 cy=%2717%27 r=%278%27 fill=%27none%27 stroke=%27%23ffffff%27 stroke-width=%272.5%27/%3E%3Cpath d=%27M16 17V12%27 stroke=%27%23c42f56%27 stroke-width=%272.5%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yeseva+One&amp;family=Jost:wght@400..600&amp;display=swap">
+<link rel="stylesheet" href="vibe.css">
+<style>
+  html { font-synthesis-weight: none; }
+  /* ---- тема «павильон»: серые панели киоска, графитовая вывеска, розы ---- */
+  .v-page {
+    --v-canvas: #e5e7e6; --v-surface: #f4f5f4;
+    --v-ink: #23292c; --v-ink-soft: #566064;
+    --v-accent: #c42f56; --v-accent-ink: #ffffff;
+    --v-font-display: "Yeseva One", Georgia, serif;
+    --v-font-text: "Jost", "Segoe UI", system-ui, sans-serif;
+    --v-display-weight: 400;
+    --v-shadow-color: 35 41 44;
+    --fascia: #2b3033;
+    --rose: 196 47 86;
+  }
+  html, body { background: #e5e7e6; }
+  :focus-visible { outline: 2px solid var(--v-accent); outline-offset: 3px; }
+  .v-page .v-display { font-weight: 400; letter-spacing: 0; }
+
+  /* ---- шапка = вывеска павильона: графитовый короб, белые буквы ---- */
+  .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: var(--v-4);
+    padding: var(--v-2) var(--v-gutter); background: var(--fascia); color: #fff; box-shadow: 0 1px 0 rgb(0 0 0 / .25); }
+  .bar__mark { display: inline-flex; align-items: baseline; gap: .7em; min-height: 44px; align-items: center; text-decoration: none; color: #fff; white-space: nowrap; }
+  .bar__word { font-family: var(--v-font-display); font-size: clamp(1.35rem, 1rem + 1vw, 1.8rem); letter-spacing: .06em; line-height: 1; }
+  .bar__name { font-size: var(--v-t-sm); opacity: .75; }
+  .bar__right { display: flex; align-items: center; gap: var(--v-4); }
+  .bar__tel { color: #fff; text-decoration: none; font-weight: 500; font-size: var(--v-t-sm); display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--v-2); }
+  @media (max-width: 700px) {
+    .bar__tel, .bar__name { display: none; }
+    .bar .v-btn { padding: 0 1em; min-height: 44px; font-size: .8rem; }
+  }
+
+  /* ---- 1 · первый экран ---- */
+  .hero { min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(2rem, 5vw, 5rem); align-items: center;
+    padding: clamp(6.5rem, 14vh, 8.5rem) var(--v-gutter) clamp(2.5rem, 7vh, 4.5rem); }
+  .hero__copy { display: flex; flex-direction: column; align-items: flex-start; }
+  .hero__where { font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .hero h1 { font-family: var(--v-font-display); font-weight: 400; font-size: clamp(2.3rem, 1rem + 3.4vw, 4.4rem); line-height: 1.04; letter-spacing: 0; max-width: 15ch; text-wrap: balance; }
+  .hero__lede { max-width: 36rem; font-size: var(--v-t-lg); line-height: 1.5; }
+  .hero__cta { display: flex; flex-wrap: wrap; gap: var(--v-3); }
+  .hero__meta { display: flex; flex-wrap: wrap; gap: var(--v-2) var(--v-6); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .hero__meta b { color: var(--v-ink); font-weight: 600; }
+  .hero__photo { position: relative; margin: 0; height: min(76svh, 52rem); border-radius: 2px; overflow: hidden; box-shadow: var(--v-e2); }
+  .hero__photo img { width: 100%; height: 100%; object-fit: cover; }
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; gap: 0; padding: 3.6rem 0 var(--v-8); align-items: start; }
+    .hero__photo { order: -1; height: 52svh; border-radius: 0; box-shadow: none; }
+    .hero__photo::after { content: ""; position: absolute; inset: 45% 0 0 0; background: linear-gradient(to top, var(--v-canvas), transparent); }
+    .hero__copy { padding: 0 var(--v-gutter); margin-top: -2.4rem; position: relative; z-index: 1; }
+    .hero h1 { font-size: clamp(2rem, 8.6vw, 2.7rem); }
+    .hero__lede { font-size: var(--v-t-base); }
+  }
+
+  /* ---- 2 · фирменный ход: секундомер «букет за 10 минут» ---- */
+  .sw { height: 100%; display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: clamp(2rem, 6vw, 6rem); align-items: center;
+    padding: clamp(5rem, 12vh, 7rem) var(--v-gutter) clamp(2rem, 6vh, 4rem); max-width: 84rem; margin: 0 auto; }
+  .sw__dial { position: relative; justify-self: center; width: min(100%, 58vh, 30rem); aspect-ratio: 1 / 1; container-type: inline-size; }
+  .sw__crown { position: absolute; left: 50%; top: -7%; width: 13%; height: 9%; margin-left: -6.5%; border-radius: 6px 6px 2px 2px; background: var(--fascia); }
+  .sw__crown::after { content: ""; position: absolute; left: 30%; right: 30%; top: 100%; height: 30%; background: var(--fascia); }
+  .sw__face { position: absolute; inset: 0; border-radius: 50%; background: var(--v-surface);
+    box-shadow: inset 0 0 0 clamp(8px, 1.4vw, 14px) var(--fascia), var(--v-e2); }
+  .sw__fill { position: absolute; inset: 9%; border-radius: 50%;
+    background: conic-gradient(rgb(var(--rose) / .16) calc(var(--v-p, 0) * 360deg), transparent 0); }
+  .sw__tick { position: absolute; left: 50%; top: 8.5%; width: 3px; height: 6%; margin-left: -1.5px; background: var(--v-ink); border-radius: 2px;
+    transform-origin: 50% calc(41.5 / 6 * 100%); transform: rotate(var(--deg)); }
+  .sw__tick--s { width: 1.5px; height: 3.5%; margin-left: -.75px; background: var(--v-ink-soft); transform-origin: 50% calc(41.5 / 3.5 * 100%); }
+  .sw__num { position: absolute; left: 50%; top: 50%; font-family: var(--v-font-display); font-size: clamp(.95rem, .7rem + .6vw, 1.3rem); color: var(--v-ink);
+    translate: -50% -50%; transform: rotate(var(--deg)) translateY(-28cqw) rotate(calc(-1 * var(--deg))); }
+  .sw__hand { position: absolute; left: 50%; bottom: 50%; width: 3px; height: 40%; margin-left: -1.5px; border-radius: 3px; background: var(--v-accent);
+    transform-origin: 50% 100%; transform: rotate(calc(var(--v-p, 0) * 360deg)); }
+  .sw__hand::after { content: ""; position: absolute; left: 50%; top: 100%; width: 3px; height: 22%; margin-left: -1.5px; background: var(--v-accent); }
+  .sw__pin { position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--v-accent); box-shadow: 0 0 0 4px var(--v-surface); }
+  .sw__read { position: absolute; left: 0; right: 0; top: 60%; text-align: center; }
+  .sw__min { font-family: var(--v-font-display); font-size: clamp(2rem, 1.2rem + 2.4vw, 3.4rem); line-height: 1; font-variant-numeric: tabular-nums; }
+  .sw__unit { display: block; margin-top: .3rem; font-size: var(--v-t-xs); color: var(--v-ink-soft); }
+  .sw__copy { max-width: 34rem; }
+  .sw__copy h2 { text-wrap: balance; max-width: 14ch; }
+  .sw__steps { position: relative; min-height: 13rem; }
+  .sw__steps > div { position: absolute; left: 0; top: 0; right: 0; }
+  .sw__n { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; border: 1.5px solid var(--v-accent); color: var(--v-accent);
+    font-weight: 600; font-size: var(--v-t-sm); }
+  .sw__steps h3 { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-xl); line-height: 1.15; }
+  .sw__steps p { max-width: 40ch; color: var(--v-ink); opacity: .88; }
+  .sw__steps blockquote p { font-size: var(--v-t-lg); line-height: 1.45; opacity: 1; }
+  .sw__steps blockquote footer { font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .sw__note { font-size: var(--v-t-xs); color: var(--v-ink-soft); max-width: 40ch; }
+  @media (max-width: 860px) {
+    .sw { grid-template-columns: 1fr; grid-template-rows: auto 1fr; gap: var(--v-5); align-items: start; padding: 4.6rem var(--v-gutter) var(--v-5); }
+    .sw__dial { width: min(64vw, 34vh); grid-row: 1; margin-top: var(--v-4); }
+    .sw__copy { grid-row: 2; }
+    .sw__copy h2 { font-size: var(--v-t-xl); max-width: none; }
+    .sw__steps { min-height: 11rem; }
+    .sw__steps h3 { font-size: var(--v-t-lg); }
+    .sw__steps blockquote p { font-size: var(--v-t-base); }
+    .sw__note { display: none; }
+  }
+
+  /* ---- 3 · назовите сумму: сообщение в WhatsApp ---- */
+  .sum { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+  .sum h2 { max-width: 16ch; text-wrap: balance; }
+  .sum__intro { color: var(--v-ink-soft); max-width: 40rem; }
+  .pick { border: 0; padding: 0; min-width: 0; }
+  .pick legend { padding: 0; font-weight: 600; font-size: var(--v-t-base); }
+  .pick__row { display: flex; flex-wrap: wrap; gap: var(--v-2); }
+  .chip { position: relative; }
+  .chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .chip span { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.05em; border-radius: 999px; border: 1.5px solid var(--v-hair-strong);
+    background: var(--v-surface); font-size: var(--v-t-sm); cursor: pointer; transition: background-color .2s var(--v-ease-out), border-color .2s var(--v-ease-out), color .2s var(--v-ease-out); }
+  .chip input:checked + span { background: var(--fascia); border-color: var(--fascia); color: #fff; }
+  .chip input:focus-visible + span { outline: 2px solid var(--v-accent); outline-offset: 3px; }
+  .chip:hover span { border-color: var(--v-ink); }
+  .msg { background: var(--v-surface); border-radius: 2px; padding: var(--v-5); box-shadow: inset 0 0 0 1px var(--v-hair); max-width: 40rem; }
+  .msg__label { font-size: var(--v-t-xs); color: var(--v-ink-soft); }
+  .msg__text { font-size: var(--v-t-base); line-height: 1.5; }
+  .msg__send { display: flex; flex-wrap: wrap; gap: var(--v-3); align-items: center; }
+  .msg__send small { font-size: var(--v-t-xs); color: var(--v-ink-soft); }
+  .sum__side { display: grid; gap: var(--v-6); }
+  .sum__fig { margin: 0; border-radius: 2px; overflow: hidden; aspect-ratio: 3 / 4; box-shadow: var(--v-e2); }
+  .sum__fig img { width: 100%; height: 100%; object-fit: cover; }
+  .q p { line-height: 1.5; }
+  .q footer { font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .q { padding-left: var(--v-4); border-left: 2px solid var(--v-accent); }
+  @media (max-width: 860px) {
+    .sum { grid-template-columns: 1fr; }
+    .sum__fig { aspect-ratio: 4 / 3; }
+  }
+
+  /* ---- 4 · кроме букетов ---- */
+  .more { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+  .more__figs { display: grid; grid-template-columns: 1fr 1fr; gap: var(--v-4); align-items: end; }
+  .more__figs figure { margin: 0; border-radius: 2px; overflow: hidden; box-shadow: var(--v-e1); }
+  .more__figs img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .more__figs figure:first-child { aspect-ratio: 3 / 4; }
+  .more__figs figure:last-child { aspect-ratio: 1 / 1.1; margin-bottom: 18%; }
+  .list li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: var(--v-1) var(--v-5); padding: var(--v-4) 0; border-top: 1px solid var(--v-hair-strong); }
+  .list li:last-child { border-bottom: 1px solid var(--v-hair-strong); }
+  .list strong { font-weight: 600; }
+  .list span { color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  @media (max-width: 860px) {
+    .more { grid-template-columns: 1fr; }
+    .more__figs { order: 2; }
+    .list li { grid-template-columns: 1fr; }
+  }
+
+  /* ---- 5 · если вас нет рядом ---- */
+  .far { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+  .far__fig { margin: 0; border-radius: 2px; overflow: hidden; aspect-ratio: 3 / 4; box-shadow: var(--v-e2); }
+  .far__fig img { width: 100%; height: 100%; object-fit: cover; }
+  .far h2 { max-width: 14ch; }
+  .far__lede { max-width: 38rem; color: var(--v-ink-soft); }
+  .far__qs { display: grid; gap: var(--v-6); }
+  @media (max-width: 860px) { .far { grid-template-columns: 1fr; } .far__fig { aspect-ratio: 4 / 3; order: 2; } }
+
+  /* ---- 6 · отзывы с Яндекс Карт ---- */
+  .reviews__head { display: flex; flex-wrap: wrap; gap: var(--v-6); align-items: end; justify-content: space-between; }
+  .reviews__rating { display: flex; align-items: center; gap: var(--v-3); font-size: var(--v-t-sm); flex-wrap: wrap; }
+  .reviews__rating a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--v-2); color: var(--v-ink); }
+  .reviews__num { font-family: var(--v-font-display); font-size: var(--v-t-2xl); line-height: 1; }
+  .reviews__stars { --size: 1.1rem; display: inline-block; width: calc(var(--size) * 5); height: var(--size);
+    background: linear-gradient(90deg, var(--v-accent) calc(var(--r, 0) / 5 * 100%), var(--v-hair-strong) 0);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x; }
+  .reviews__stars--sm { --size: .8rem; vertical-align: middle; }
+  .reviews__list { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: var(--v-6); align-items: start; }
+  .reviews__item { padding-top: var(--v-5); border-top: 1px solid var(--v-hair-strong); }
+  .reviews__item--big .reviews__text { font-family: var(--v-font-display); font-size: var(--v-t-xl); line-height: 1.3; }
+  .reviews__text { text-wrap: pretty; }
+  .reviews__meta { font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .reviews__meta b { color: var(--v-ink); font-weight: 600; }
+  .reviews__fact { padding-top: var(--v-5); border-top: 1px solid var(--v-hair); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  @media (max-width: 860px) { .reviews__list { grid-template-columns: 1fr; } .reviews__item--big .reviews__text { font-size: var(--v-t-lg); } }
+
+  /* ---- 7 · где павильон ---- */
+  .close { min-height: 100svh; display: grid; grid-template-rows: 1fr auto; padding: clamp(6rem, 14vh, 9rem) var(--v-gutter) 0;
+    background: radial-gradient(60rem 40rem at calc(var(--v-mx, .5) * 100%) calc(var(--v-my, .5) * 100%), rgb(var(--rose) / .09), transparent 60%); }
+  .close__inner { align-self: center; display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; padding-bottom: var(--v-9); }
+  .close__inner h2 { max-width: 15ch; text-wrap: balance; }
+  .close__lede { color: var(--v-ink-soft); max-width: 36rem; }
+  .close__tel { display: inline-block; font-family: var(--v-font-display); font-size: clamp(2rem, 1rem + 3.2vw, 3.4rem); text-decoration: none; color: var(--v-ink); line-height: 1; }
+  .close__cta { display: flex; flex-wrap: wrap; gap: var(--v-3); }
+  .close__meta { display: grid; grid-template-columns: 1fr 1fr; gap: var(--v-4) var(--v-6); color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .close__meta b { display: block; color: var(--v-ink); font-weight: 600; font-size: var(--v-t-base); margin-top: var(--v-1); }
+  .close__meta a { color: var(--v-ink); }
+  .close__fig { margin: 0; border-radius: 2px; overflow: hidden; box-shadow: var(--v-e2); aspect-ratio: 4 / 3; }
+  .close__fig img { width: 100%; height: 100%; object-fit: cover; }
+  .close__fig figcaption { font-size: var(--v-t-xs); color: var(--v-ink-soft); padding: var(--v-2) 0 0; }
+  .close__right { display: grid; gap: var(--v-6); }
+  .foot { display: flex; justify-content: space-between; gap: var(--v-4); padding: var(--v-6) 0; border-top: 1px solid var(--v-hair-strong); font-size: var(--v-t-xs); color: var(--v-ink-soft); flex-wrap: wrap; }
+  @media (max-width: 860px) {
+    .close { min-height: 0; padding-top: clamp(5rem, 12vh, 7rem); }
+    .close__inner { grid-template-columns: 1fr; gap: var(--v-7); padding-bottom: var(--v-8); }
+    .close__meta { grid-template-columns: 1fr; }
+  }
+
+  /* движок обнуляет отступы у h1–h3, p, ul, figure (.v-page p) – свои отступы с той же силой селектора */
+  .v-page h4, .v-page blockquote, .v-page fieldset { margin: 0; }
+  .v-page .hero h1 { margin-top: var(--v-4); }
+  .v-page .hero__lede { margin-top: var(--v-5); }
+  .v-page .hero__cta { margin-top: var(--v-6); }
+  .v-page .hero__meta { margin-top: var(--v-6); }
+  .v-page .sw__copy h2 { margin-bottom: var(--v-6); }
+  .v-page .sw__steps h3 { margin-top: var(--v-3); }
+  .v-page .sw__steps p { margin-top: var(--v-3); }
+  .v-page .sw__steps blockquote footer { margin-top: var(--v-3); }
+  .v-page .sw__note { margin-top: var(--v-5); }
+  .v-page .sum__intro { margin-top: var(--v-4); }
+  .v-page .pick { margin-top: var(--v-6); }
+  .v-page .pick legend { margin-bottom: var(--v-3); }
+  .v-page .msg { margin-top: var(--v-7); }
+  .v-page .msg__text { margin-top: var(--v-2); }
+  .v-page .msg__send { margin-top: var(--v-5); }
+  .v-page .q footer { margin-top: var(--v-2); }
+  .v-page .list { margin-top: var(--v-6); }
+  .v-page .far__lede { margin-top: var(--v-4); }
+  .v-page .far__qs { margin-top: var(--v-7); }
+  .v-page .reviews__head { margin-bottom: var(--v-7); }
+  .v-page .reviews__meta { margin-top: var(--v-4); }
+  .v-page .reviews__fact { margin-top: var(--v-7); }
+  .v-page .close__lede { margin-top: var(--v-5); }
+  .v-page .close__tel { margin-top: var(--v-6); }
+  .v-page .close__cta { margin-top: var(--v-6); }
+  @media (max-width: 860px) { .v-page .sw__copy h2 { margin-bottom: var(--v-4); } }
+
+  @media (prefers-reduced-motion: reduce) { .chip span { transition: none; } }
+</style>
+</head>
+<body>
+<div class="v-page">
+  <span data-v-progress></span>
+
+  <header class="bar">
+    <a class="bar__mark" href="#top"><span class="bar__word">ЦВЕТЫ</span><span class="bar__name">ФлориВэлл</span></a>
+    <nav class="bar__right" aria-label="Быстрые ссылки">
+      <a class="bar__tel" href="tel:+79057497856">+7 (905) 749-78-56</a>
+      <a class="v-btn" href="#summa">Заказать букет</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- 1 · УЗНАВАНИЕ -->
+    <section data-v-act="flow" data-v-drift="#e5e7e6" aria-label="ФлориВэлл, цветы в Люберцах">
+      <div class="hero">
+        <div class="hero__copy">
+          <p class="hero__where">Павильон ФлориВэлл, улица Авиаторов</p>
+          <h1>Букеты в Люберцах у метро «Котельники» – под вашу сумму</h1>
+          <p class="hero__lede">Скажите повод и бюджет – флорист соберёт букет при вас. Нужна доставка – договоритесь по телефону или в WhatsApp.</p>
+          <div class="hero__cta">
+            <a class="v-btn" href="#summa">Выбрать сумму</a>
+            <a class="v-btn v-btn--ghost" href="tel:+79057497856">Позвонить</a>
+          </div>
+          <p class="hero__meta"><span><b>Каждый день 08:00–22:00</b></span><span><b>5,0</b> на Яндекс Картах, 255 оценок</span></p>
+        </div>
+        <figure class="hero__photo">
+          <img src="assets/rozy.webp" alt="Букет с розовой гортензией и красными розами в розовой упаковке" width="1200" height="1600" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2 · ФИРМЕННЫЙ ХОД: секундомер -->
+    <section data-v-act="pin" data-v-span="2.4" data-v-drift="#e5e7e6" id="sekundomer" aria-label="Как собирают букет">
+      <div data-v-stage>
+        <div class="sw">
+          <div class="sw__dial" aria-hidden="true">
+            <span class="sw__crown"></span>
+            <span class="sw__face"></span>
+            <span class="sw__fill"></span>
+            <i class="sw__tick" style="--deg:0deg"></i><i class="sw__tick sw__tick--s" style="--deg:18deg"></i>
+            <i class="sw__tick" style="--deg:36deg"></i><i class="sw__tick sw__tick--s" style="--deg:54deg"></i>
+            <i class="sw__tick" style="--deg:72deg"></i><i class="sw__tick sw__tick--s" style="--deg:90deg"></i>
+            <i class="sw__tick" style="--deg:108deg"></i><i class="sw__tick sw__tick--s" style="--deg:126deg"></i>
+            <i class="sw__tick" style="--deg:144deg"></i><i class="sw__tick sw__tick--s" style="--deg:162deg"></i>
+            <i class="sw__tick" style="--deg:180deg"></i><i class="sw__tick sw__tick--s" style="--deg:198deg"></i>
+            <i class="sw__tick" style="--deg:216deg"></i><i class="sw__tick sw__tick--s" style="--deg:234deg"></i>
+            <i class="sw__tick" style="--deg:252deg"></i><i class="sw__tick sw__tick--s" style="--deg:270deg"></i>
+            <i class="sw__tick" style="--deg:288deg"></i><i class="sw__tick sw__tick--s" style="--deg:306deg"></i>
+            <i class="sw__tick" style="--deg:324deg"></i><i class="sw__tick sw__tick--s" style="--deg:342deg"></i>
+            <span class="sw__num" style="--deg:0deg">10</span><span class="sw__num" style="--deg:72deg">2</span><span class="sw__num" style="--deg:144deg">4</span>
+            <span class="sw__num" style="--deg:216deg">6</span><span class="sw__num" style="--deg:288deg">8</span>
+            <span class="sw__read"><span class="sw__min" data-min>0</span><span class="sw__unit">минут</span></span>
+            <i class="sw__hand"></i>
+            <i class="sw__pin"></i>
+          </div>
+          <div class="sw__copy">
+            <div data-v-cue="0 1 0 0" data-v-rise="0">
+              <h2 class="v-display v-display--lg">Букет, пока вы ждёте</h2>
+            </div>
+            <div class="sw__steps">
+              <div data-v-cue="0 0.26 0 0.05">
+                <span class="sw__n">1</span>
+                <h3>Вы говорите повод и сумму</h3>
+                <p>Например: маме на день рождения, до 3 000 ₽. Можно написать заранее в WhatsApp и прийти к готовому.</p>
+              </div>
+              <div data-v-cue="0.27 0.51 0.05 0.05">
+                <span class="sw__n">2</span>
+                <h3>Флорист подбирает цветы</h3>
+                <p>Из того, что сегодня в павильоне, и подсказывает, что свежее и что будет дольше стоять.</p>
+              </div>
+              <div data-v-cue="0.52 0.76 0.05 0.05">
+                <span class="sw__n">3</span>
+                <h3>Собирает и упаковывает</h3>
+                <p>Добавит открытку, шар или сладкий подарок, если нужно.</p>
+              </div>
+              <div data-v-cue="0.77 1 0.05 0">
+                <span class="sw__n">4</span>
+                <blockquote>
+                  <p>«Я уже опаздывала и засекла ради интереса, за 10 мин букет был готов»</p>
+                  <footer>Наталья Иванова, 4 марта 2024, Яндекс Карты</footer>
+                </blockquote>
+              </div>
+            </div>
+            <p class="sw__note">Время – из отзыва покупательницы. Сколько займёт ваш букет, подскажут в павильоне.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · ВЫБОР: назовите сумму -->
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#e5e7e6" id="summa" aria-label="Заказать букет на свою сумму">
+      <div class="v-wrap sum">
+        <div>
+          <h2 class="v-display v-display--lg">Назовите сумму – букет соберут в неё</h2>
+          <p class="sum__intro">Букет каждый раз собирают заново, поэтому цен на витрине нет. Выберите сумму и повод – сообщение для WhatsApp напишется само.</p>
+
+          <form class="pickform" action="#" onsubmit="return false">
+            <fieldset class="pick">
+              <legend>Сумма</legend>
+              <div class="pick__row">
+                <label class="chip"><input type="radio" name="sum" value="до 2 000 ₽"><span>до 2 000 ₽</span></label>
+                <label class="chip"><input type="radio" name="sum" value="2 000–3 000 ₽" checked><span>2 000–3 000 ₽</span></label>
+                <label class="chip"><input type="radio" name="sum" value="3 000–5 000 ₽"><span>3 000–5 000 ₽</span></label>
+                <label class="chip"><input type="radio" name="sum" value="от 5 000 ₽"><span>от 5 000 ₽</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="pick">
+              <legend>Повод</legend>
+              <div class="pick__row">
+                <label class="chip"><input type="radio" name="povod" value="на день рождения" checked><span>День рождения</span></label>
+                <label class="chip"><input type="radio" name="povod" value="маме"><span>Маме</span></label>
+                <label class="chip"><input type="radio" name="povod" value="девушке"><span>Девушке</span></label>
+                <label class="chip"><input type="radio" name="povod" value="учителю или воспитателю"><span>Учителю или воспитателю</span></label>
+                <label class="chip"><input type="radio" name="povod" value="просто так"><span>Просто так</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="pick">
+              <legend>Как получить</legend>
+              <div class="pick__row">
+                <label class="chip"><input type="radio" name="kak" value="заберу в павильоне" checked><span>Заберу в павильоне</span></label>
+                <label class="chip"><input type="radio" name="kak" value="нужна доставка, адрес и время напишу"><span>Нужна доставка</span></label>
+              </div>
+            </fieldset>
+          </form>
+
+          <div class="msg" aria-live="polite">
+            <p class="msg__label">Ваше сообщение</p>
+            <p class="msg__text" data-msg>Здравствуйте! Нужен букет на день рождения, сумма 2 000–3 000 ₽, заберу в павильоне.</p>
+            <div class="msg__send">
+              <a class="v-btn" data-wa href="https://wa.me/79057497856" rel="noopener" target="_blank" data-v-magnet="0.2">Отправить в WhatsApp</a>
+              <small>или позвоните: <a href="tel:+79057497856">+7 (905) 749-78-56</a></small>
+            </div>
+          </div>
+        </div>
+
+        <div class="sum__side">
+          <figure class="sum__fig" data-v-reveal="up" data-v-reveal-at="0.1 0.45">
+            <img src="assets/tyulpany.webp" alt="Композиция с розовыми орхидеями и розами в бордовой шляпной коробке" width="900" height="1200" loading="lazy" decoding="async">
+          </figure>
+          <blockquote class="q" data-v-in data-v-in-self>
+            <p>«Просто говорю флористу Яне, что мне нужно в этот раз и бюджет, и на следующий день готов отличный букет! Остается только забрать.»</p>
+            <footer>Карина, 26 мая 2022, Яндекс Карты</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · КРОМЕ БУКЕТОВ (по карточке и отзывам) -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#e5e7e6" aria-label="Что ещё есть в павильоне">
+      <div class="v-wrap more">
+        <div class="more__figs">
+          <figure data-v-reveal="up" data-v-reveal-at="0.05 0.4"><img src="assets/piony.webp" alt="Букет с красными пионовидными розами, пионами и зеленью" width="1000" height="1290" loading="lazy" decoding="async"></figure>
+          <figure data-v-reveal="up" data-v-reveal-at="0.12 0.47"><img src="assets/korobka.webp" alt="Композиция из роз, хризантем и альстромерий в белой коробке" width="900" height="990" loading="lazy" decoding="async"></figure>
+        </div>
+        <div data-v-in data-v-stagger="60">
+          <h2 class="v-display v-display--md">Кроме букетов</h2>
+          <ul class="list">
+            <li><strong>Композиции в коробках</strong><span>Удобно дарить: не нужна ваза.</span></li>
+            <li><strong>Открытки и упаковка</strong><span>Поздравительные открытки и подарочная упаковка.</span></li>
+            <li><strong>Гелевые шары и сладкие подарки</strong><span>Можно взять вместе с букетом.</span></li>
+            <li><strong>Цветы в колбе и комнатные растения</strong><span>Для тех, кому нужен подарок надолго.</span></li>
+            <li><strong>Свадебная флористика</strong><span>Букет невесты и оформление – обсудите заранее.</span></li>
+            <li><strong>Заказ на дату</strong><span>Букет к нужному дню, с небольшой предоплатой.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · ДОСТАВКА: если вас нет рядом -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#e5e7e6" id="dostavka" aria-label="Доставка">
+      <div class="v-wrap far">
+        <figure class="far__fig" data-v-reveal="up" data-v-reveal-at="0.1 0.45">
+          <img src="assets/gortenziya.webp" alt="Букет из розовых тюльпанов и роз с эвкалиптом в голубой упаковке" width="900" height="1200" loading="lazy" decoding="async">
+        </figure>
+        <div>
+          <div data-v-in data-v-stagger="60">
+            <h2 class="v-display v-display--md">Если вас нет рядом</h2>
+            <p class="far__lede">Букет согласуют по телефону или в WhatsApp и отправят с доставкой. Стоимость и время доставки скажут при заказе.</p>
+          </div>
+          <div class="far__qs" data-v-in data-v-stagger="90">
+            <blockquote class="q">
+              <p>«Заказывали цветы сотруднику на день рождение, сами находились в другом городе, согласовали букет по телефону с доставкой. Привезли быстро шикарный букет.»</p>
+              <footer>Роман, 24 июня 2024, Яндекс Карты</footer>
+            </blockquote>
+            <blockquote class="q">
+              <p>«Очень оперативно подобрали букет на нужную сумму и предпочтения, доставили так же оперативно. Букет ничем не отличился от заявленного фото.»</p>
+              <footer>София, 16 июня 2024, Яндекс Карты</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · ДОВЕРИЕ: отзывы с Яндекс Карт, дословно -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#e5e7e6" id="otzyvy" aria-label="Отзывы с Яндекс Карт">
+      <div class="v-wrap reviews">
+        <div class="reviews__head" data-v-in data-v-stagger="60">
+          <h2 class="v-display v-display--md">Что пишут на Яндекс Картах</h2>
+          <div class="reviews__rating">
+            <span class="reviews__num v-nums">5,0</span>
+            <span class="reviews__stars" style="--r: 5" aria-label="рейтинг 5,0 из 5"></span>
+            <span class="v-soft">255 оценок, 194 отзыва</span>
+            <a href="https://yandex.ru/maps/org/florivell/50658545861/reviews/" rel="noopener" target="_blank">Читать все отзывы</a>
+          </div>
+        </div>
+        <ul class="reviews__list" data-v-in data-v-stagger="90">
+          <li class="reviews__item reviews__item--big">
+            <p class="reviews__text">«Из ближайших цветочных этот - самый лучший. Вялые цветы не втюхивают. Прихожу минимум 4 раза в год, всегда свежий товар.»</p>
+            <p class="reviews__meta"><b>Louie de Pon</b>, 28 апреля 2024 <span class="reviews__stars reviews__stars--sm" style="--r: 5" aria-label="оценка 5"></span></p>
+          </li>
+          <li class="reviews__item">
+            <p class="reviews__text">«Я объездила 3 магазина цветов в Люберцах и везде были какие-то не свежие,а здесь девушка за 7 минут мне собрала очень красивый и нежный букетик и самое главное свежий!»</p>
+            <p class="reviews__meta"><b>Феликс Месропян</b>, 18 ноября 2022 <span class="reviews__stars reviews__stars--sm" style="--r: 5" aria-label="оценка 5"></span></p>
+          </li>
+          <li class="reviews__item">
+            <p class="reviews__text">«Уютный с большим и разнообразным выбором ассортимента цветов, магазинчик. Флорист Анна помогла определиться с выбором и созданием букета. Я рада, что нашла рядом с домом, благодаря отзывам отличный цветочный магазин!»</p>
+            <p class="reviews__meta"><b>Татьяна М</b>, 23 февраля 2024 <span class="reviews__stars reviews__stars--sm" style="--r: 5" aria-label="оценка 5"></span></p>
+          </li>
+        </ul>
+        <p class="reviews__fact" data-v-in data-v-in-self>Отзывы скопированы с карточки на Яндекс Картах без правок.</p>
+      </div>
+    </section>
+
+    <!-- 7 · ДЕЙСТВИЕ: где павильон -->
+    <section data-v-act="flow" data-v-drift="#e5e7e6" id="gde" aria-label="Где павильон">
+      <div class="close" data-v-spotlight>
+        <div class="close__inner">
+          <div data-v-in data-v-stagger="80">
+            <h2 class="v-display v-display--lg">Серый павильон с вывеской «Цветы»</h2>
+            <p class="close__lede">На улице Авиаторов в 115-м квартале, рядом с метро «Котельники». Зайдите по дороге или напишите заранее – букет будет ждать.</p>
+            <a class="close__tel v-nums" href="tel:+79057497856">+7 (905) 749-78-56</a>
+            <div class="close__cta">
+              <a class="v-btn" data-wa href="https://wa.me/79057497856" rel="noopener" target="_blank" data-v-magnet="0.22">Написать в WhatsApp</a>
+              <a class="v-btn v-btn--ghost" href="https://yandex.ru/maps/org/florivell/50658545861/" rel="noopener" target="_blank">Маршрут на Яндекс Картах</a>
+            </div>
+          </div>
+          <div class="close__right" data-v-in data-v-stagger="60">
+            <figure class="close__fig">
+              <img src="assets/pavilon.webp" alt="Серый павильон с тёмной вывеской «Цветы» на тротуаре среди деревьев" width="956" height="720" loading="lazy" decoding="async">
+              <figcaption>Павильон осенью 2025 года, фото Яндекс Карт</figcaption>
+            </figure>
+            <div class="close__meta">
+              <span>Адрес<b>Люберцы, 115-й квартал, улица Авиаторов</b></span>
+              <span>Часы<b>Каждый день 08:00–22:00</b></span>
+              <span>Мессенджеры<b>WhatsApp и Viber на этот номер</b></span>
+              <span>ВКонтакте<b><a href="https://vk.ru/lyflowers" rel="noopener" target="_blank">vk.ru/lyflowers</a></b></span>
+            </div>
+          </div>
+        </div>
+        <footer class="foot">
+          <span>ФлориВэлл, цветы в Люберцах</span>
+          <span>Букеты, композиции, открытки, шары, цветы в колбе, комнатные растения, доставка</span>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="vibe.js"></script>
+<script>
+  Vibe.mount(document.querySelector('.v-page'));
+
+  // Секундомер: число минут в центре идёт за прокруткой (--v-p акта от движка).
+  (function () {
+    var act = document.getElementById('sekundomer'), out = act.querySelector('[data-min]'), last = -1;
+    function tick() {
+      var p = parseFloat(getComputedStyle(act).getPropertyValue('--v-p')) || 0;
+      var m = Math.max(0, Math.min(10, Math.round(p * 10)));
+      if (m !== last) { last = m; out.textContent = m; }
+    }
+    window.addEventListener('scroll', function () { requestAnimationFrame(tick); }, { passive: true });
+    tick();
+  })();
+
+  // «Назовите сумму»: выбор складывается в готовое сообщение для WhatsApp.
+  (function () {
+    var form = document.querySelector('.pickform'), text = document.querySelector('[data-msg]');
+    var links = [].slice.call(document.querySelectorAll('[data-wa]'));
+    function val(n) { var c = form.querySelector('input[name="' + n + '"]:checked'); return c ? c.value : ''; }
+    function update() {
+      var msg = 'Здравствуйте! Нужен букет ' + val('povod') + ', сумма ' + val('sum') + ', ' + val('kak') + '.';
+      text.textContent = msg;
+      links.forEach(function (a) { a.href = 'https://wa.me/79057497856?text=' + encodeURIComponent(msg); });
+    }
+    form.addEventListener('change', update);
+    update();
+  })();
+</script>
+</body>
+</html>
